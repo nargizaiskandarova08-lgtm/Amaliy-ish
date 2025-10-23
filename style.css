@@ -1,0 +1,10 @@
+body{
+    background-image: url(https://www.bmw-m.com/content/dam/bmw/marketBMW_M/www_bmw-m_com/all-models/m-automobile/m5-limousine/2024/bmw-m5-posi-disclaimer-ig-01-16x9.jpg);
+    background-size: cover;
+    background-repeat: repeat-x;
+    background-image: linear-gradient(https://www.bmw-m.com/content/dam/bmw/marketBMW_M/www_bmw-m_com/all-models/m-automobile/m5-limousine/2024/bmw-m5-posi-disclaimer-ig-01-16x9.jpg);
+    .caption{
+        background-color: blue;
+        color: turquoise;
+    }
+}
